@@ -30,7 +30,7 @@
 - Designed and configured a network topology.
 - Applied networking concepts and troubleshooting techniques.
   
-- ### 📊 Excel Sales Data Analysis Project 
+### 📊 Excel Sales Data Analysis Project 
 - Analyzed sales data using Microsoft Excel to generate business insights and performance reports.
 - Applied SUM, IF, COUNTIF, SUMIF, VLOOKUP, and XLOOKUP functions.
 - Calculated total sales and categorized performance metrics.
@@ -44,11 +44,13 @@
 - Generated business insights to support data-driven decision-making.
 - Applied data visualization techniques to communicate analytical findings.
 
-### 📦 Inventory Control Data Analysis System 
-- Analyzed inventory data to support stock optimization and inventory management.
-- Applied data analytics techniques to identify operational improvement opportunities.
-- Created process flowcharts and business process models.
-- Generated reports and recommendations based on analytical findings.
+### Inventory Control Data Analysis Project (2026 June)
+- Collected and structured inventory data to support stock tracking and management decisions.
+- Performed data analysis using Excel to identify stock levels, product performance, and inventory value.
+- Applied Excel functions (SUM, COUNTIF, IF) along with Pivot Tables for data summarization.
+- Designed charts and an interactive dashboard to visualize inventory trends and insights.
+- Identified low stock items and high demand products to improve inventory optimization.
+- Generated data-driven insights and recommendations to support business decision making.
 
 ## Certifications
 - Cisco Networking Academy – Introduction to Data Science
