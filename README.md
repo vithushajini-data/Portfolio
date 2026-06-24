@@ -29,7 +29,7 @@
 ### Cisco Packet Tracer Network Project
 - Designed and configured a network topology.
 - Applied networking concepts and troubleshooting techniques.
-- 
+  
 - ### 📊 Excel Sales Data Analysis Project 
 - Analyzed sales data using Microsoft Excel to generate business insights and performance reports.
 - Applied SUM, IF, COUNTIF, SUMIF, VLOOKUP, and XLOOKUP functions.
