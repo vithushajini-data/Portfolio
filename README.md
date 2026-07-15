@@ -51,15 +51,22 @@
 - Designed charts and an interactive dashboard to visualize inventory trends and insights.
 - Identified low stock items and high demand products to improve inventory optimization.
 - Generated data-driven insights and recommendations to support business decision making.
+  
+### 📊 Master Global Budgets Historical Data Analysis(2026 July)
+**Tools:** Python | Pandas | Jupyter Notebook | Power BI
+- Analyzed historical global budget data using Python (Pandas) and Power BI.
+- Performed data cleaning, preprocessing, and exploratory data analysis (EDA).
+- Developed interactive dashboards to identify budget trends and category-wise spending patterns.
+- Skills: Python | Pandas | Power BI | Data Visualization | Data Cleaning
 
 ## Certifications
 - Cisco Networking Academy – Introduction to Data Science
 - Cisco Networking Academy - Introduction to Modern AI
- – HP LIFE - Data Science & Analytics
- – HP LIFE - Artificial Intelligence for Beginners
- – HP LIFE - Agile Project Management
- – HP LIFE - Effective Leadership
- – HP LIFE- Customer Experience (CX) for Business Success
+- HP LIFE - Data Science & Analytics
+- HP LIFE - Artificial Intelligence for Beginners
+- HP LIFE - Agile Project Management
+- HP LIFE - Effective Leadership
+- HP LIFE- Customer Experience (CX) for Business Success
 
 ## Goals for 2026
 - Build a strong Data Analytics portfolio
