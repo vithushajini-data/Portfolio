@@ -3,17 +3,22 @@
 ## About Me
 🎓 Pearson BTEC Higher National Diploma in Data Analytics student interested in Data Analytics and Data Science
 
-📊 Learning and working with:
-- SQL
-- Power BI
-- Microsoft Excel
-- Database Design
-- Data Visualization
+## Skills
+Python (Pandas, NumPy, Matplotlib)
+SQL / SQL Server
+Excel (Pivot Tables, XLOOKUP, Dashboards)
+Power BI (DAX, Data Modeling)
+Data Cleaning
+Exploratory Data Analysis (EDA)
+Data Visualization
 
-🌱 Currently improving my skills in:
-- Advanced SQL
-- Power BI Dashboards
-- Data Analysis Projects
+## Tools
+Jupyter Notebook
+Power BI Desktop
+GitHub
+Excel
+SQL Server
+Visual Studio
 
 ## Projects
 
