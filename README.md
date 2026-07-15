@@ -4,21 +4,21 @@
 🎓 Pearson BTEC Higher National Diploma in Data Analytics student interested in Data Analytics and Data Science
 
 ## Skills
-Python (Pandas, NumPy, Matplotlib)
-SQL / SQL Server
-Excel (Pivot Tables, XLOOKUP, Dashboards)
-Power BI (DAX, Data Modeling)
-Data Cleaning
-Exploratory Data Analysis (EDA)
-Data Visualization
+- Python (Pandas, NumPy, Matplotlib)
+- SQL / SQL Server
+- Excel (Pivot Tables, XLOOKUP, Dashboards)
+- Power BI (DAX, Data Modeling)
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
 
 ## Tools
-Jupyter Notebook
-Power BI Desktop
-GitHub
-Excel
-SQL Server
-Visual Studio
+- Jupyter Notebook
+- Power BI Desktop
+- GitHub
+- Excel
+- SQL Server
+- Visual Studio
 
 ## Projects
 
@@ -35,14 +35,14 @@ Visual Studio
 - Designed and configured a network topology.
 - Applied networking concepts and troubleshooting techniques.
   
-### 📊 Excel Sales Data Analysis Project 
+### Excel Sales Data Analysis Project 
 - Analyzed sales data using Microsoft Excel to generate business insights and performance reports.
 - Applied SUM, IF, COUNTIF, SUMIF, VLOOKUP, and XLOOKUP functions.
 - Calculated total sales and categorized performance metrics.
 - Analyzed regional sales performance using Excel formulas.
 - Structured raw data into meaningful reports for decision-making.
 
-### 📈 Sales Trend Analysis Project
+### Sales Trend Analysis Project
 - Performed data cleaning and exploratory data analysis (EDA) on sales datasets.
 - Identified sales patterns, seasonal trends, and key performance indicators (KPIs).
 - Created dashboards and visual reports using Microsoft Excel.
@@ -57,7 +57,7 @@ Visual Studio
 - Identified low stock items and high demand products to improve inventory optimization.
 - Generated data-driven insights and recommendations to support business decision making.
   
-### 📊 Master Global Budgets Historical Data Analysis(2026 July)
+### Master Global Budgets Historical Data Analysis(2026 July)
 **Tools:** Python | Pandas | Jupyter Notebook | Power BI
 - Analyzed historical global budget data using Python (Pandas) and Power BI.
 - Performed data cleaning, preprocessing, and exploratory data analysis (EDA).
